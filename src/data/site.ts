@@ -5,7 +5,7 @@ export const site = {
   url: 'https://otimizo.com.br',
   // Preencher com o ID do contêiner do Google Tag Manager (ex.: GTM-XXXXXXX).
   // GA4, Pixel da Meta e conversão do Google Ads são configurados dentro do GTM.
-  gtmId: '',
+  gtmId: 'GTM-M9SPTF9L',
   email: 'contato@otimizodigital.com.br',
   telefone: '(41) 99984-2667',
   whatsappNumero: '5541999842667',
